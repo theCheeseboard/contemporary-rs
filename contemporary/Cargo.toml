@@ -45,13 +45,13 @@ freedesktop-icons = "0.4.0"
 ashpd = { version = "0.11", features = ["async-std"], default-features = false }
 
 [target.'cfg(target_os="macos")'.dependencies]
-objc2 = "0.6"
-objc2-foundation = "0.3"
-objc2-app-kit = "0.3"
-objc2-av-foundation = "0.3"
-objc2-core-foundation = "0.3"
-objc2-io-kit = "0.3"
-block2 = "0.6"
+objc2 = { workspace = true }
+objc2-foundation = { workspace = true }
+objc2-app-kit = { workspace = true }
+objc2-av-foundation = { workspace = true }
+objc2-core-foundation = { workspace = true }
+objc2-io-kit = { workspace = true }
+block2 = { workspace = true }
 
 [target.'cfg(target_os="windows")'.dependencies]
 windows = "0.62"

@@ -70,13 +70,14 @@ mod cldr;
 mod list_builder;
 pub mod locale_formattable;
 pub mod modifiers;
+mod platform;
 
 use crate::cldr::CldrData;
 use icu::decimal::DecimalFormatter;
 use icu::decimal::input::Decimal;
 use icu::locale::subtags::{Language, Region};
 use icu::locale::{Direction, Locale as IcuLocale, LocaleDirectionality, locale};
-use locale_config::Locale as LocaleConfigLocale;
+use platform::Locale as LocaleConfigLocale;
 
 use crate::list_builder::ListBuilder;
 use smallvec::SmallVec;

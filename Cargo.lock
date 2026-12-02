@@ -1255,11 +1255,15 @@ version = "0.4.1"
 dependencies = [
  "chrono",
  "icu",
- "locale_config",
+ "lazy_static",
+ "objc2 0.6.5",
+ "objc2-foundation 0.3.2",
+ "regex",
  "rust-embed",
  "serde",
  "serde_json",
  "smallvec",
+ "winapi",
 ]
 
 [[package]]
@@ -4094,19 +4098,6 @@ name = "litrs"
 version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4744e383959f0db86ede514b809b1c53251889093803c05267acc7d4e7030d70"
-
-[[package]]
-name = "locale_config"
-version = "0.3.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "08d2c35b16f4483f6c26f0e4e9550717a2f6575bcd6f12a53ff0c490a94a6934"
-dependencies = [
- "lazy_static",
- "objc",
- "objc-foundation",
- "regex",
- "winapi",
-]
 
 [[package]]
 name = "lock_api"
