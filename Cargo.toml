@@ -20,6 +20,9 @@ members = [
     "cntp_macros", "i18n/cntp_i18n_parlance_source",
 ]
 
+[workspace.package]
+version = "0.5.0"
+
 [workspace.dependencies]
 gpui = { version = "1", package = "gpui-unofficial" }
 gpui_platform = { version = "1", package = "gpui-platform-gpui-unofficial", features = ["x11", "wayland", "font-kit"] }

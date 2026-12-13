@@ -1,6 +1,6 @@
 [package]
 name = "cargo-cntp-deploy"
-version = "0.5.0"
+version = { workspace = true }
 edition = "2024"
 license = "MIT"
 keywords = ["cntp", "deployment"]
